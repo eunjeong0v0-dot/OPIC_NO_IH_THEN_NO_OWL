@@ -57,8 +57,10 @@ Honestly, I tried a can of beer with my friend in high school. I was just curiou
 **Q.** You indicated that you go to bars. Describe the bar you go to most often. Tell me everything about that place in detail.
 **한글 뜻.** 바에 간다고 하셨는데요. 가장 자주 가는 바를 묘사해 주세요. 그곳에 대해 자세히 모든 걸 말해주세요.
 
-**A.** I go to this cozy little bar near my place pretty often with my boyfriend. It's only a short walk from my apartment, so it's a good place to just hang out with him after work or on weekends. It is a pretty cozy place, and the atmosphere is really nice and relaxing. It sells various kinds of drinks, but honestly, what I really love there is their homemade ice cream. The staff are all very friendly too. Since I don't drink, I always order orange juice there. We usually just chat and enjoy the mood, and sometimes we end up staying there for hours just talking. So, this is the bar I go to most often.
-**한글 뜻.** 저는 남자친구랑 집 근처에 있는 아늑한 바에 꽤 자주 가요. 저희 집에서 잠깐 걸어가면 되는 거리라서 일 끝나고나 주말에 같이 놀기 좋은 곳이에요. 되게 아늑한 곳이고 분위기도 진짜 좋고 편안해요. 다양한 술을 파는데, 솔직히 제가 진짜 좋아하는 건 거기 수제 아이스크림이에요. 직원분들도 다 친절해요. 저는 술을 안 마셔서 항상 오렌지 주스를 시켜요. 보통 그냥 수다 떨면서 분위기 즐기는 편이고, 가끔은 몇 시간씩 얘기만 하다 오기도 해요. 그래서 이 바가 제가 제일 자주 가는 곳이에요.
+**A.** I go to this bar called Alkimia pretty often with my boyfriend. It's only a short walk from my apartment, so it's a good place to just hang out with him after work or on weekends. It is a pretty cozy place, and the atmosphere is really nice and relaxing. It sells various kinds of drinks, but honestly, the reason I love it so much is because they have homemade ice cream there. The staff are all very friendly too. Since I don't drink, I always order orange juice there. We usually just chat and enjoy the mood, and sometimes we end up staying there for hours just talking. So, this is the bar I go to most often.
+**한글 뜻.** 저는 남자친구랑 "알키미아"라는 바에 꽤 자주 가요. 저희 집에서 잠깐 걸어가면 되는 거리라서 일 끝나고나 주말에 같이 놀기 좋은 곳이에요. 되게 아늑한 곳이고 분위기도 진짜 좋고 편안해요. 다양한 술을 파는데, 솔직히 제가 그렇게 좋아하는 이유는 거기 수제 아이스크림이 있어서예요. 직원분들도 다 친절해요. 저는 술을 안 마셔서 항상 오렌지 주스를 시켜요. 보통 그냥 수다 떨면서 분위기 즐기는 편이고, 가끔은 몇 시간씩 얘기만 하다 오기도 해요. 그래서 이 바가 제가 제일 자주 가는 곳이에요.
+
+⚠️ "Alkimia"는 "알키미아"를 영어로 추측 표기한 거예요 — 실제 간판 영어 표기 확인되면 알려주세요.
 
 ---
 
