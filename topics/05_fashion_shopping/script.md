@@ -1,0 +1,69 @@
+# 전화영어 Unit 5 — 패션 & 쇼핑 (풀 스크립트)
+
+⚠️ C(온라인/오프라인 선호 이유)와 "오늘 입은 옷"은 오순 님 실제 정보 없이 임시로 채워둔 부분 — 실제랑 다르면 알려주시면 바로 수정
+
+---
+
+## 브레인스토밍: Let's talk about how people in your country shop.
+
+**1) What kind of clothes do people wear in winter?**
+겨울에 어떤 옷을 입나요?
+
+In winter, people usually wear thick jackets, mufflers, and sometimes gloves. Layering is pretty common too.
+겨울엔 보통 두꺼운 자켓이랑 목도리를 입고, 가끔 장갑도 껴요. 레이어드하는 것도 흔해요.
+
+**2) Do people follow celebrities' styles?**
+사람들이 연예인 스타일을 따라가나요?
+
+Yeah, I think a lot of people do, especially young people. They check what celebrities wear and try to copy the style.
+네, 특히 젊은 사람들은 많이 따라가는 것 같아요. 연예인들이 뭘 입는지 보고 비슷하게 따라 입으려고 해요.
+
+**3) Do people wear traditional clothes in daily life?**
+일상에서 전통 옷을 입나요?
+
+Not really, honestly. We usually wear hanbok only on special occasions, like holidays or weddings.
+사실 그렇게 자주는 아니에요. 보통 명절이나 결혼식 같은 특별한 날에만 한복을 입어요.
+
+**4) What are some fashion items people don't like to see?**
+사람들이 보기 싫어하는 패션 아이템이 있나요?
+
+I think some people don't like overly flashy or mismatched outfits. It can look kind of messy.
+너무 화려하거나 안 어울리는 조합은 좀 별로라고 생각하는 사람들이 있는 것 같아요. 좀 지저분해 보일 수 있어요.
+
+---
+
+## A. 한국인 쇼핑 방식
+**Q.** Tell me how Koreans buy their clothes. Where is the most popular shopping center? Is online shopping common?
+**한글 뜻.** 한국인들이 옷을 어떻게 사는지 말해주세요. 가장 인기 있는 쇼핑센터는 어디인가요? 온라인 쇼핑이 흔한가요?
+
+**A.** I think people like going to shopping malls or department stores. In Seoul, Myeongdong and Hongdae are shopping areas people like. We also like online shopping. It is very common in Korea. We can pay with our smartphone quickly. Plus, we can return items easily.
+**한글 뜻.** 사람들이 쇼핑몰이나 백화점 가는 걸 좋아하는 것 같아요. 서울에서는 명동이랑 홍대가 사람들이 좋아하는 쇼핑 지역이에요. 온라인 쇼핑도 좋아해요. 한국에서 되게 흔해요. 스마트폰으로 빠르게 결제할 수 있어요. 게다가, 반품도 쉽게 할 수 있어요.
+
+---
+
+## B. 유행 아이템 — 최근 산 아이템(목도리)으로 연결
+**Q.** Are Koreans sensitive to fashion trends? What is the most beloved fashion item this season? Did you buy it?
+**한글 뜻.** 한국인들이 유행에 민감한가요? 이번 시즌 가장 인기 있는 패션 아이템은 뭔가요? 사셨나요?
+
+**A.** Honestly, I'm not really sure what's trendy right now — I don't follow fashion trends that closely. But I do know mufflers are pretty popular these days. Actually, I recently bought one myself — it's a sky blue color, and it's actually a couple item with my boyfriend. It's made of this really soft, fluffy material. I'm going to Sapporo soon, so I thought it'd be perfect for the cold weather there.
+**한글 뜻.** 솔직히, 요즘 뭐가 유행인지는 잘 몰라요 — 패션 트렌드를 그렇게 자세히 챙겨보는 편은 아니에요. 근데 요즘 목도리가 꽤 인기 있는 건 알아요. 사실 저도 최근에 하나 샀어요 — 하늘색이고, 남자친구랑 커플로 맞춘 거예요. 재질이 되게 폭신폭신해요. 곧 삿포로에 가야 해서, 거기 추운 날씨에 딱 맞을 것 같아서 샀어요.
+
+🗣️ 발음 참고: "Honestly" — h는 묵음! **"아니스틀리"**에 가깝게 발음 (오네스틀리 X)
+
+---
+
+## C. 온라인 vs 오프라인 쇼핑 — ⚠️ 임시 작성 (실제 취향 다르면 수정)
+**Q.** Do you like online shopping or offline shopping? Which is better you think and why is that?
+**한글 뜻.** 온라인 쇼핑이 좋아요, 오프라인 쇼핑이 좋아요? 어떤 게 더 낫다고 생각하고 이유는요?
+
+**A.** I personally like online shopping for several reasons. I think it's more convenient because I can just order from my bed without going anywhere. Plus, I can get a refund easily when I change my mind. On top of that, I like reading other people's reviews before I buy something.
+**한글 뜻.** 저는 개인적으로 온라인 쇼핑을 좋아해요, 몇 가지 이유가 있어요. 그냥 침대에서 아무 데도 안 가고 주문할 수 있어서 더 편한 것 같아요. 게다가, 마음이 바뀌면 쉽게 환불도 받을 수 있어요. 그리고, 뭔가 사기 전에 다른 사람들 리뷰 읽는 것도 좋아해요.
+
+---
+
+## OPIc Question — 본인 패션 스타일 & 오늘 입은 옷 — ⚠️ 임시 작성
+**Q.** What kind of clothes do you like to wear personally? What are you wearing today? Give me all the details about your fashion style.
+**한글 뜻.** 개인적으로 어떤 옷을 즐겨 입나요? 오늘은 뭘 입고 있나요? 패션 스타일에 대해 자세히 말해주세요.
+
+**A.** To tell you about my fashion style, I think I am very simple and comfortable. I love cozy clothes like hoodies and sweatpants. However, when I go out, I must wear something neater, like a nice top and jeans. Sometimes I wear a cardigan. I don't really try to stay up-to-date, but if there's a trendy item I like, I buy it — like the muffler I mentioned earlier. Today, I'm wearing a basic white t-shirt and jeans. The t-shirt doesn't have buttons, it's just plain. Plus, I'm wearing a cardigan. Oh, and I'm wearing sneakers.
+**한글 뜻.** 제 패션 스타일에 대해 말하자면, 저는 되게 심플하고 편한 쪽인 것 같아요. 후드티나 트레이닝 바지 같은 편한 옷을 좋아해요. 근데 밖에 나갈 땐 좀 더 깔끔한 걸 입어야 해요, 예쁜 상의랑 청바지 같은 거요. 가끔 가디건도 입어요. 유행을 열심히 따라가는 편은 아닌데, 마음에 드는 트렌디한 아이템이 있으면 사요 — 아까 말한 목도리처럼요. 오늘은 기본 흰 티셔츠랑 청바지를 입고 있어요. 티셔츠는 단추 없이 그냥 심플해요. 그리고 가디건도 입고 있어요. 아, 운동화도 신고 있어요.
