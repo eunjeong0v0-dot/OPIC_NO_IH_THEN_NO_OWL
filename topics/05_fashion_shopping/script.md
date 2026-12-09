@@ -1,6 +1,6 @@
 # 전화영어 Unit 5 — 패션 & 쇼핑 (풀 스크립트)
 
-⚠️ C(온라인/오프라인 선호 이유)와 "오늘 입은 옷"은 오순 님 실제 정보 없이 임시로 채워둔 부분 — 실제랑 다르면 알려주시면 바로 수정
+⚠️ "오늘 입은 옷"은 오순 님 실제 정보 없이 임시로 채워둔 부분 — 실제랑 다르면 알려주시면 바로 수정 (C는 온라인 쇼핑 선호로 확정, 집순이 성향 반영해서 유머러스하게 완성됨)
 
 ---
 
@@ -52,12 +52,12 @@ I think some people don't like overly flashy or mismatched outfits. It can look 
 
 ---
 
-## C. 온라인 vs 오프라인 쇼핑 — ⚠️ 임시 작성 (실제 취향 다르면 수정)
+## C. 온라인 vs 오프라인 쇼핑 — 집순이 성향 반영, 오픽노잼 유머 스타일
 **Q.** Do you like online shopping or offline shopping? Which is better you think and why is that?
 **한글 뜻.** 온라인 쇼핑이 좋아요, 오프라인 쇼핑이 좋아요? 어떤 게 더 낫다고 생각하고 이유는요?
 
-**A.** I personally like online shopping for several reasons. I think it's more convenient because I can just order from my bed without going anywhere. Plus, I can get a refund easily when I change my mind. On top of that, I like reading other people's reviews before I buy something.
-**한글 뜻.** 저는 개인적으로 온라인 쇼핑을 좋아해요, 몇 가지 이유가 있어요. 그냥 침대에서 아무 데도 안 가고 주문할 수 있어서 더 편한 것 같아요. 게다가, 마음이 바뀌면 쉽게 환불도 받을 수 있어요. 그리고, 뭔가 사기 전에 다른 사람들 리뷰 읽는 것도 좋아해요.
+**A.** Honestly, I'm a huge fan of online shopping — like, a HUGE fan. I think it's way more convenient because I can literally just lie in my bed, scroll on my phone, and boom, new clothes show up at my door two days later. I don't even have to put on real pants to go shopping, which is honestly a dream come true for someone like me who hates leaving the house. Plus, if I don't like something, I can just send it back and get a refund — no awkward conversations with salespeople required, and I'm obviously a huge fan of that too. On top of that, I love reading other people's reviews before I buy anything — like, I'll read through fifty reviews for a five-dollar pair of socks, that's just who I am. So yeah, online shopping is basically made for lazy homebodies like me.
+**한글 뜻.** 솔직히, 저는 온라인 쇼핑 완전 광팬이에요 — 진짜 완전 광팬. 그냥 침대에 누워서 폰으로 스크롤만 하면, 짜잔, 이틀 뒤에 새 옷이 문 앞에 와있으니까 훨씬 편한 것 같아요. 쇼핑하러 가려고 제대로 된 바지를 입을 필요도 없는데, 집 나가는 거 싫어하는 저 같은 사람한테는 그게 진짜 꿈만 같은 일이에요. 게다가, 마음에 안 들면 그냥 반품하고 환불받으면 돼요 — 직원이랑 어색한 대화 할 필요 없이요, 저는 당연히 그것도 완전 좋아해요. 그리고, 뭐 사기 전에 다른 사람들 리뷰 읽는 것도 좋아해요 — 5천원짜리 양말 하나 사는데 리뷰 50개를 다 읽는 사람이거든요, 그게 그냥 저예요. 그래서, 온라인 쇼핑은 완전 저 같은 게으른 집순이를 위해 만들어진 것 같아요.
 
 ---
 
