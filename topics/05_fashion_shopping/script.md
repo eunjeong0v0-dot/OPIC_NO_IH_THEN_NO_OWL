@@ -1,6 +1,6 @@
 # 전화영어 Unit 5 — 패션 & 쇼핑 (풀 스크립트)
 
-⚠️ "오늘 입은 옷"은 오순 님 실제 정보 없이 임시로 채워둔 부분 — 실제랑 다르면 알려주시면 바로 수정 (C는 온라인 쇼핑 선호로 확정, 집순이 성향 반영해서 유머러스하게 완성됨)
+※ C는 온라인 쇼핑 선호로 확정, 집순이 성향 반영해서 유머러스하게 완성됨. OPIc Question은 "가디건+치마" 실제 착장으로 완성 (신발만 추측)
 
 ---
 
@@ -65,5 +65,7 @@ I think some people don't like overly flashy or mismatched outfits. It can look 
 **Q.** What kind of clothes do you like to wear personally? What are you wearing today? Give me all the details about your fashion style.
 **한글 뜻.** 개인적으로 어떤 옷을 즐겨 입나요? 오늘은 뭘 입고 있나요? 패션 스타일에 대해 자세히 말해주세요.
 
-**A.** To tell you about my fashion style, I think I am very simple and comfortable. I love cozy clothes like hoodies and sweatpants. However, when I go out, I must wear something neater, like a nice top and jeans. Sometimes I wear a cardigan. I don't really try to stay up-to-date, but if there's a trendy item I like, I buy it — like the muffler I mentioned earlier. Today, I'm wearing a basic white t-shirt and jeans. The t-shirt doesn't have buttons, it's just plain. Plus, I'm wearing a cardigan. Oh, and I'm wearing sneakers.
-**한글 뜻.** 제 패션 스타일에 대해 말하자면, 저는 되게 심플하고 편한 쪽인 것 같아요. 후드티나 트레이닝 바지 같은 편한 옷을 좋아해요. 근데 밖에 나갈 땐 좀 더 깔끔한 걸 입어야 해요, 예쁜 상의랑 청바지 같은 거요. 가끔 가디건도 입어요. 유행을 열심히 따라가는 편은 아닌데, 마음에 드는 트렌디한 아이템이 있으면 사요 — 아까 말한 목도리처럼요. 오늘은 기본 흰 티셔츠랑 청바지를 입고 있어요. 티셔츠는 단추 없이 그냥 심플해요. 그리고 가디건도 입고 있어요. 아, 운동화도 신고 있어요.
+**A.** To tell you about my fashion style, I think I am very simple and comfortable. I love cozy clothes like hoodies and sweatpants. However, when I go out, I must wear something neater, like a nice top and a skirt. I don't really try to stay up-to-date, but if there's a trendy item I like, I buy it — like the muffler I mentioned earlier. Today, I'm wearing a cardigan and a skirt. The cardigan has buttons down the front, and I think it looks pretty neat. Oh, and I'm also wearing some comfortable flats to go with it.
+**한글 뜻.** 제 패션 스타일에 대해 말하자면, 저는 되게 심플하고 편한 쪽인 것 같아요. 후드티나 트레이닝 바지 같은 편한 옷을 좋아해요. 근데 밖에 나갈 땐 좀 더 깔끔한 걸 입어야 해요, 예쁜 상의랑 치마 같은 거요. 유행을 열심히 따라가는 편은 아닌데, 마음에 드는 트렌디한 아이템이 있으면 사요 — 아까 말한 목도리처럼요. 오늘은 가디건에 치마를 입고 있어요. 가디건은 앞에 단추가 달려있는데, 꽤 깔끔해 보이는 것 같아요. 아, 그리고 편한 플랫슈즈도 신고 있어요.
+
+⚠️ "플랫슈즈" 부분은 추측해서 넣은 거라, 실제 신발이 다르면 알려주세요
