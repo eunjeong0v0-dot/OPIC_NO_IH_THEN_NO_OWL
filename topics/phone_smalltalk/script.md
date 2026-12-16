@@ -71,3 +71,10 @@ So, I went to Hakodate for four days with my boyfriend, from last Thursday to th
 남자친구랑 지난 목요일부터 이번 일요일까지 4일 동안 하코다테에 다녀왔어요. 솔직히 제일 좋았던 건 하코다테산에서 본 야경이었어요 — 세계 3대 야경 중 하나라고 하던데, 진짜 너무 예뻤어요, 도시 전체가 반짝이는 것처럼 보였어요. 아침시장에도 갔는데 거기서 엄청 큰 해산물 덮밥을 아침으로 먹었어요, 성게알이랑 연어알이 밥 위에 잔뜩 올라간 거요 — 저는 완전 먹는 거 좋아하는 사람이라 거의 천국이었어요. 고료카쿠라는 별 모양의 옛날 성터에도 가서 공원을 산책했어요. 아, 그리고 그 유명한 오징어 아이스크림도 먹어봤는데, 이상하게 들리지만 사실 꽤 맛있었어요, 하하. 제일 웃겼던 순간은 아마 눈길에서 미끄러질 뻔했을 때였어요, 홋카이도 겨울 길이 얼마나 미끄러운지 깜빡했거든요 — 남자친구가 그동안 내내 저 보고 웃었어요. 전체적으로 너무 재밌는 여행이었고, 솔직히 돌아오기 싫었어요.
 
 ⚠️ 위 디테일(야경/아침시장/고료카쿠/오징어 아이스크림/눈길 미끄러짐)은 오순 님이 "너가 알아서" 하라고 해서 임의로 만든 내용 — 실제 여행과 다르면 말씀해주세요
+
+### 원숭이 온천 에피소드 (유노카와, 실제 다녀온 곳)
+**영어**
+Oh, and one more thing — we also went to see the monkey onsen near Yunokawa. It's this place where monkeys just chill in a hot spring pool, and honestly, it was so funny to watch. They just sat there with their eyes half closed, looking so relaxed, like they didn't have a single worry in the world. I think I related to them a little too much, to be honest — like, that's literally my dream life, just soaking in hot water and doing nothing all day. My boyfriend said I looked just as relaxed as the monkeys, which I'm going to take as a compliment, haha.
+
+**한글 뜻**
+아, 그리고 하나 더요 — 유노카와 근처에 있는 원숭이 온천도 보러 갔어요. 원숭이들이 그냥 온천 물에 편하게 있는 곳인데, 솔직히 보는 게 너무 웃겼어요. 다들 눈을 반쯤 감고 앉아서 세상 걱정 하나도 없다는 표정으로 완전 편안해 보였어요. 솔직히 좀 과하게 공감됐어요 — 그게 완전 제 꿈의 삶이거든요, 그냥 따뜻한 물에 몸 담그고 하루 종일 아무것도 안 하는 거요. 남자친구가 저도 원숭이들만큼 편안해 보인다고 했는데, 그건 칭찬으로 받아들이기로 했어요, 하하.
