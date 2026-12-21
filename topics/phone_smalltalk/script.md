@@ -52,6 +52,15 @@
 
 ## 4. 그날그날 실제 근황 (날짜별로 아래에 계속 추가)
 
+### 2026-12-21 — 기관지염 기침 드립
+**영어**
+"Oh, honestly, I've had this terrible bronchitis, so I've been coughing non-stop for days. I think I'm basically getting abs from all this coughing at this point, haha."
+
+**한글 뜻**
+"아, 솔직히 저 기관지염 걸려서 며칠째 기침이 계속 나요. 이 정도면 기침 때문에 복근 생길 것 같아요, 하하."
+
+🗣️ 발음 참고: "bronchitis" = 브란카이티스 (강세는 "카이"에)
+
 ### 2026-12-14 — 하코다테 여행 복귀
 **영어**
 "Oh, actually, I was on vacation until today! It started last Thursday. I went to Hakodate, and it was honestly so much fun. But, I'm feeling a little sad right now, because tomorrow I have to go back to my normal daily routine. I really don't want to, haha."
