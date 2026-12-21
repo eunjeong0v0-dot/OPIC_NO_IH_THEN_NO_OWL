@@ -29,8 +29,8 @@ I'd say food photos are the most common, honestly. Every meal has to be photogra
 **Q.** Some people think social networking sites have lots of bad effects on society. Do you agree or disagree? What are some negative effects they can have on teens?
 **한글 뜻.** SNS가 사회에 나쁜 영향을 많이 끼친다고 생각하는 사람들이 있어요. 동의하나요, 안 하나요? 십대들에게 끼치는 부정적 영향은 뭐가 있나요?
 
-**A.** I agree with that statement. Firstly, there are too many fake, overly edited posts on social media, like people showing off a perfect life that isn't even real. Plus, there's harmful content like cyberbullying or inappropriate photos. Teenagers are exposed to them too much, so I think they need a parental guide.
-**한글 뜻.** 저는 그 말에 동의해요. 첫째, 소셜 미디어에는 가짜나 과하게 편집된 게시물이 너무 많아요, 진짜도 아닌 완벽한 삶을 보여주려는 식으로요. 게다가, 사이버 괴롭힘이나 부적절한 사진 같은 유해 콘텐츠도 있어요. 십대들이 그런 걸 너무 많이 노출돼서, 부모의 지도가 필요한 것 같아요.
+**A.** I agree with that statement. I think one of the biggest problems is that social media makes people compare themselves to others way too much. Like, people only post the glamorous, best moments of their life, but that's obviously not what their life looks like 365 days a year. Still, seeing all those perfect posts can make you feel kind of small or pathetic about your own life, even though you know, logically, it's not realistic. Plus, there's other harmful content too, like cyberbullying or inappropriate photos. Teenagers are exposed to this too much, so I think they need some kind of guidance.
+**한글 뜻.** 저는 그 말에 동의해요. 제일 큰 문제 중 하나는 소셜 미디어가 사람들을 너무 많이 서로 비교하게 만든다는 거예요. 사람들이 자기 인생의 화려하고 제일 좋은 순간만 올리잖아요, 근데 그게 당연히 365일 내내 그런 모습은 아닐 텐데요. 그래도 그런 완벽한 게시물들을 계속 보다 보면, 머리로는 비현실적이란 걸 알면서도 괜스레 제 자신이 초라하게 느껴지기도 해요. 게다가, 사이버 괴롭힘이나 부적절한 사진 같은 다른 유해 콘텐츠도 있고요. 십대들이 그런 걸 너무 많이 노출돼서, 어느 정도 지도가 필요한 것 같아요.
 
 ---
 
