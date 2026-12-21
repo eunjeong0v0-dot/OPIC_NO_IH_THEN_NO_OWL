@@ -1,6 +1,6 @@
 # 전화영어 Unit 7 — SNS 풀 스크립트
 
-⚠️ C("친구가 올린 푸딩 영상")는 임의로 만든 내용 — 실제 경험 다르면 알려주시면 바로 교체
+※ C: 요즘 실제로 크리스마스 음식 영상 많이 본다는 것 반영 (크리스마스 케이크 영상으로 완성)
 ※ B/OPIc Question: 전 남친 차단 이유는 "팔로우가 소름끼쳐서"가 아니라 "지금 남자친구에 대한 예의"로 수정 완료
 
 ---
@@ -47,8 +47,8 @@ I'd say food photos are the most common, honestly. Every meal has to be photogra
 **Q.** Tell me about a memorable post you saw on a social networking site. What was that about and why did you think that was special?
 **한글 뜻.** SNS에서 본 기억에 남는 게시물에 대해 말해주세요. 뭐였고 왜 특별하다고 생각했나요?
 
-**A.** I remember a post my friend uploaded last week. It was a video of this YouTuber making a giant pudding — like, an absurdly huge one, using literally a kiddie pool as a mold. It looked ridiculous but so delicious, so I honestly want to try making one myself sometime.
-**한글 뜻.** 지난주에 친구가 올린 게시물이 기억나요. 어떤 유튜버가 엄청 큰 푸딩을 만드는 영상이었는데 — 진짜 터무니없이 커서, 아기 수영장을 틀로 썼더라고요. 좀 어이없는데 너무 맛있어 보여서, 솔직히 저도 언젠가 한번 만들어보고 싶어요.
+**A.** Honestly, lately my whole feed has been full of Christmas food videos, since it's almost Christmas. One that really stuck with me was this video of a YouTuber making this huge, really elaborate Christmas cake — like a strawberry shortcake covered in cream, with little chocolate decorations and a tiny Santa on top. It looked so good that I actually added "make a Christmas cake" to my to-do list this year.
+**한글 뜻.** 솔직히 요즘 크리스마스가 다가와서 그런지 피드가 온통 크리스마스 음식 영상이에요. 그중에서 제일 기억에 남는 건 어떤 유튜버가 엄청 정성스러운 크리스마스 케이크를 만드는 영상이었어요 — 생크림 가득한 딸기 케이크에, 초콜릿 장식이랑 작은 산타 인형까지 올려서요. 너무 맛있어 보여서 "올해는 크리스마스 케이크 만들기"를 제 할 일 목록에 추가했어요.
 
 ---
 
