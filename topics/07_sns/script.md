@@ -47,8 +47,8 @@ I'd say food photos are the most common, honestly. Every meal has to be photogra
 **Q.** Tell me about a memorable post you saw on a social networking site. What was that about and why did you think that was special?
 **한글 뜻.** SNS에서 본 기억에 남는 게시물에 대해 말해주세요. 뭐였고 왜 특별하다고 생각했나요?
 
-**A.** Honestly, I think most of the posts I remember are the ones that go viral, not just random stuff my friends post. One that really stuck with me was about this butcher shop that got hit with a huge no-show — like, a customer ordered a thousand kilograms of beef and then just never showed up to pick it up. The owner's son posted about it online, just asking people for a little help. And almost right away, people from all over the country started ordering the beef, and it completely sold out. Honestly, I thought that was such a good example of social media actually helping people, for once.
-**한글 뜻.** 솔직히 제가 기억하는 게시물은 대부분 친구가 올린 거라기보다는 화제가 된 글들인 것 같아요. 그중에서 제일 기억에 남는 건 어떤 정육점이 엄청난 노쇼 피해를 입었다는 글이었어요 — 손님이 소고기 천 킬로그램을 주문해놓고 찾으러 안 왔대요. 그 사장님 아들이 SNS에 그 얘기를 올리면서 도와달라고 했는데, 거의 바로 전국 각지에서 사람들이 주문하기 시작해서 완판됐어요. 솔직히 저는 그게 SNS가 사람들을 진짜 도와주는 좋은 예라고 생각했어요, 모처럼요.
+**A.** Honestly, I think most of the posts I remember are the ones that go viral, not just random stuff my friends post. One that really stuck with me was about this butcher shop that got hit with a huge no-show — like, a customer ordered a thousand kilograms of beef and then just never showed up to pick it up. The owner's son posted about it online, just asking people for a little help. And almost right away, people from all over the country started ordering the beef, and it completely sold out. Honestly, I thought that was such a good example of social media actually helping people.
+**한글 뜻.** 솔직히 제가 기억하는 게시물은 대부분 친구가 올린 거라기보다는 화제가 된 글들인 것 같아요. 그중에서 제일 기억에 남는 건 어떤 정육점이 엄청난 노쇼 피해를 입었다는 글이었어요 — 손님이 소고기 천 킬로그램을 주문해놓고 찾으러 안 왔대요. 그 사장님 아들이 SNS에 그 얘기를 올리면서 도와달라고 했는데, 거의 바로 전국 각지에서 사람들이 주문하기 시작해서 완판됐어요. 솔직히 저는 그게 SNS가 사람들을 진짜 도와주는 좋은 예라고 생각했어요.
 
 ---
 

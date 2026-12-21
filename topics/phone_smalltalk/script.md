@@ -34,7 +34,22 @@
 
 ---
 
-## 3. 흔한 스몰토크 질문 대응 (매번 재사용 가능한 공통 버전)
+## 3. 꼬리질문/리액션 표현 (대화 더 자연스럽게 이어가기)
+
+**상대 반응에 리액션할 때**
+> "Oh no, that sounds rough!" (어머, 힘들겠어요)
+> "Aw, I'm sorry to hear that." (아, 안타깝네요)
+> "Oh really? That's good to hear!" (오 진짜요? 다행이네요)
+> "Oh wow, that sounds fun!" (오 와, 재밌겠는데요)
+
+**내가 먼저 되물을 때**
+> "So, how about you? How's your day going?" (그럼 선생님은요? 오늘 하루 어때요?)
+> "Have you been doing anything fun lately?" (요즘 재밌는 거 하신 거 있어요?)
+> "Anyway, do you have any plans for Christmas?" (아무튼, 크리스마스 계획 있으세요?)
+
+---
+
+## 4. 흔한 스몰토크 질문 대응 (매번 재사용 가능한 공통 버전)
 
 **Q: "What did you do this weekend?" (주말에 뭐 했어요?)**
 > "Oh, nothing much, honestly. I pretty much just stayed home, relaxed, and watched some videos. Just a typical lazy weekend for me, haha."
@@ -50,7 +65,7 @@
 
 ---
 
-## 4. 그날그날 실제 근황 (날짜별로 아래에 계속 추가)
+## 5. 그날그날 실제 근황 (날짜별로 아래에 계속 추가)
 
 ### 2026-12-21 — 기관지염 기침 드립
 **영어**
