@@ -67,12 +67,28 @@
 
 ## 5. 그날그날 실제 근황 (날짜별로 아래에 계속 추가)
 
-### 2026-12-28 — 크리스마스에 뭐 했는지
-**영어**
-"Honestly, I spent most of Christmas just sleeping in, haha. But we also went to the beach in Incheon and hung out there for a while, and later we went to this jjimjilbang — like a Korean sauna — also in Incheon. For dinner, we just ordered some delicious food and ate at home. Oh, and we watched this movie called Fall, about these two people stuck 600 meters up on a tower. It was honestly so intense, I was stressed out the whole time."
+### 2026-12-28 — 크리스마스에 뭐 했는지 (핑퐁 대화 버전 — 한 번에 말하지 말고 끊어서 주고받기)
 
-**한글 뜻**
-"솔직히 크리스마스 대부분은 그냥 늘어지게 잤어요, 하하. 근데 인천에 있는 바다에도 가서 좀 놀았고, 나중엔 인천에 있는 찜질방도 갔어요. 저녁은 그냥 맛있는 거 배달시켜서 집에서 먹었고요. 아, 그리고 '폴(Fall)'이라는 영화도 봤는데, 600미터 높이 탑에 갇힌 두 사람 얘기예요. 진짜 보는 내내 긴장돼서 스트레스받았어요."
+**나:** "Honestly, I mostly just slept in on Christmas, haha. I think I was just really tired from the whole year."
+(솔직히 크리스마스엔 그냥 늘어지게 잤어요, 하하. 한 해 동안 많이 피곤했나 봐요.)
+
+*(선생님 리액션 기다리기)*
+
+**나:** "Yeah, but we also went to the beach in Incheon for a bit, and later we went to this jjimjilbang — that's like a Korean sauna."
+(네, 근데 인천 바다에도 잠깐 갔었고, 나중엔 찜질방도 갔어요 — 한국식 사우나 같은 거요.)
+
+*(선생님이 사우나 관련해서 물어볼 수도 있음)*
+
+**나:** "For dinner, we just ordered some food and ate at home, nothing too fancy. Oh, and we watched this movie called Fall — have you seen it?"
+(저녁은 그냥 배달 시켜서 집에서 먹었어요, 특별한 건 없었고요. 아, 그리고 'Fall'이라는 영화도 봤는데 — 혹시 보셨어요?)
+
+*(선생님 대답 기다리기)*
+
+**나:** "It's about two people stuck 600 meters up on a tower. It was honestly so stressful to watch, haha."
+(600미터 높이 탑에 갇힌 두 사람 얘기예요. 진짜 보는 내내 스트레스받았어요, 하하.)
+
+**나 (되묻기):** "So, how about you? What did you do for Christmas?"
+(그럼 선생님은요? 크리스마스에 뭐 하셨어요?)
 
 ⚠️ "Fall"은 영화 제목 영어 표기 추측 — 실제 표기 확인되면 수정 필요
 
