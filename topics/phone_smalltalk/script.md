@@ -67,6 +67,13 @@
 
 ## 5. 그날그날 실제 근황 (날짜별로 아래에 계속 추가)
 
+### 2026-12-28 — 오랜만에 출근한 날
+**영어**
+"Oh my gosh, yes, I went back to work today for the first time in a while, and it was honestly so tough. I feel like my body completely forgot how to work after being off for the holidays, haha."
+
+**한글 뜻**
+"아, 네, 오늘 오랜만에 출근했는데, 솔직히 너무 힘들었어요. 휴일 동안 쉬다 보니까 몸이 일하는 법을 완전히 까먹은 것 같아요, 하하."
+
 ### 2026-12-28 — 크리스마스에 뭐 했는지 (핑퐁 대화 버전 — 한 번에 말하지 말고 끊어서 주고받기)
 
 **나:** "Honestly, I mostly just slept in on Christmas, haha. I think I was just really tired from the whole year."
