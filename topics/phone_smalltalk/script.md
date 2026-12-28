@@ -67,6 +67,15 @@
 
 ## 5. 그날그날 실제 근황 (날짜별로 아래에 계속 추가)
 
+### 2026-12-28 — 크리스마스에 뭐 했는지
+**영어**
+"Honestly, I spent most of Christmas just sleeping in, haha. But we also went to the beach in Incheon and hung out there for a while, and later we went to this jjimjilbang — like a Korean sauna — also in Incheon. For dinner, we just ordered some delicious food and ate at home. Oh, and we watched this movie called Fall, about these two people stuck 600 meters up on a tower. It was honestly so intense, I was stressed out the whole time."
+
+**한글 뜻**
+"솔직히 크리스마스 대부분은 그냥 늘어지게 잤어요, 하하. 근데 인천에 있는 바다에도 가서 좀 놀았고, 나중엔 인천에 있는 찜질방도 갔어요. 저녁은 그냥 맛있는 거 배달시켜서 집에서 먹었고요. 아, 그리고 '폴(Fall)'이라는 영화도 봤는데, 600미터 높이 탑에 갇힌 두 사람 얘기예요. 진짜 보는 내내 긴장돼서 스트레스받았어요."
+
+⚠️ "Fall"은 영화 제목 영어 표기 추측 — 실제 표기 확인되면 수정 필요
+
 ### 2026-12-21 — 기관지염 기침 드립
 **영어**
 "Oh, honestly, I've had this terrible bronchitis, so I've been coughing non-stop for days. I think I'm basically getting abs from all this coughing at this point, haha."
