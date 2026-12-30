@@ -67,6 +67,15 @@
 
 ## 5. 그날그날 실제 근황 (날짜별로 아래에 계속 추가)
 
+### 2026-12-30 — 연말(내일) 계획
+**영어**
+"Honestly, I don't have any big plans. I'm going to get some fresh sliced raw fish from Noryangjin to take home, and then just watch the New Year's bell ceremony on TV with my boyfriend. We're also thinking about watching a movie — we're still deciding whether to just stay in or actually go see Avengers at the theater. As for watching the sunrise, I'm giving up on that one completely, honestly — I sleep way too much for that."
+
+**한글 뜻**
+"솔직히 특별한 계획은 없어요. 노량진 가서 회 포장해서 집에 가져올 거고, 남자친구랑 TV로 제야의 종소리 보려고요. 영화도 보려고 하는데, 그냥 집에 있을지 아니면 진짜 영화관 가서 어벤져스 볼지 아직 고민 중이에요. 해돋이는 솔직히 완전 포기했어요 — 저 잠이 너무 많아서요."
+
+🗣️ 되묻기: "How about you? Any plans for the new year?"
+
 ### 2026-12-28 — 오랜만에 출근한 날
 **영어**
 "Oh my gosh, yes, I went back to work today for the first time in a while, and it was honestly so tough. I feel like my body completely forgot how to work after being off for the holidays, haha."
